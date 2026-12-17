@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Bandar%20Code&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Computer%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=blue&text=Bandar%20Code&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Computer%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=BanCode0">
